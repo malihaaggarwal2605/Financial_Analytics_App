@@ -1,0 +1,13 @@
+Bank,Strategy,Annualised Return (%),Annualised Volatility (%),Sharpe Ratio,Maximum Drawdown (%),Total Return (%)
+RBL_Bank,Buy & Hold,40.8038,32.0468,1.0315,-19.2407,39.6612
+RBL_Bank,A. Baseline SMA 12/26 long-short,-10.8219,32.1405,-0.3928,-29.8067,-10.5784
+RBL_Bank,B. Filtered long-only (MACD+RSI+volume),31.4152,28.2392,0.885,-13.0056,30.5632
+IDFC_First_Bank,Buy & Hold,-3.5921,32.7967,-0.1359,-31.6254,-3.5081
+IDFC_First_Bank,A. Baseline SMA 12/26 long-short,-13.0272,32.7926,-0.4493,-21.8943,-12.7377
+IDFC_First_Bank,B. Filtered long-only (MACD+RSI+volume),1.7644,9.2037,-0.4488,-9.6887,1.722
+Axis_Bank,Buy & Hold,14.6655,26.3677,0.4115,-17.2274,14.2925
+Axis_Bank,A. Baseline SMA 12/26 long-short,-28.996,26.3183,-1.4082,-34.9209,-28.4147
+Axis_Bank,B. Filtered long-only (MACD+RSI+volume),-1.7873,18.3473,-0.3503,-22.688,-1.7451
+HDFC_Bank,Buy & Hold,-9.8167,24.2408,-0.5653,-30.9654,-9.5945
+HDFC_Bank,A. Baseline SMA 12/26 long-short,-1.2313,24.2451,-0.1899,-29.9081,-1.2022
+HDFC_Bank,B. Filtered long-only (MACD+RSI+volume),9.9207,16.7477,0.2721,-18.0334,9.6734

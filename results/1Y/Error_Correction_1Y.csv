@@ -1,0 +1,5 @@
+Bank,UECM order,Adjustment coefficient,p-value,Bounds test conclusion,Interpretable
+RBL_Bank,"(3, 1, 2)",-0.03177893775504975,0.0294455021561348,No evidence of cointegration,No (cointegration not confirmed)
+IDFC_First_Bank,"(4, 1, 1)",-0.03586677173242465,0.012214027211219884,Inconclusive,No (cointegration not confirmed)
+Axis_Bank,"(1, 1, 1)",-0.06934044954734886,0.0009225151857464815,Inconclusive,No (cointegration not confirmed)
+HDFC_Bank,"(4, 1, 1)",-0.051641463404628274,0.003296734147062633,No evidence of cointegration,No (cointegration not confirmed)

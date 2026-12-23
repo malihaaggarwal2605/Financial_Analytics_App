@@ -1,0 +1,5 @@
+Bank,Buy signals,Sell signals,Trades taken,Win rate (%),Time invested (%),Buy & Hold (%),Algo Strategy (%),Outperformance (%),Sharpe - Buy & Hold,Sharpe - Algo,Max drawdown - Buy & Hold (%),Max drawdown - Algo (%)
+RBL_Bank,15,13,10,50.0,69.2,154.57,159.27,4.7,0.51,0.56,-56.62,-53.16
+IDFC_First_Bank,14,15,10,60.0,43.8,79.77,17.77,-62.01,0.34,-0.07,-46.68,-51.29
+Axis_Bank,15,14,11,63.6,60.0,109.44,83.81,-25.63,0.48,0.42,-28.03,-25.76
+HDFC_Bank,20,15,14,57.1,64.9,31.39,38.72,7.33,0.07,0.11,-31.74,-21.76

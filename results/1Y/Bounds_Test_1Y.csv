@@ -1,0 +1,5 @@
+Bank,UECM order,F-statistic,Lower bound (5%),Upper bound (5%),Conclusion
+RBL_Bank,"(3, 1, 2)",2.321432185922399,3.2290217,4.3222818,No evidence of cointegration
+IDFC_First_Bank,"(4, 1, 1)",3.627059697816243,3.2290217,4.3222818,Inconclusive
+Axis_Bank,"(1, 1, 1)",3.617092053317713,3.2290217,4.3222818,Inconclusive
+HDFC_Bank,"(4, 1, 1)",3.0474804808616596,3.2290217,4.3222818,No evidence of cointegration

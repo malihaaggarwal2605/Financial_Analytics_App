@@ -1,0 +1,9 @@
+Bank,Variable,Long-run coefficient,Valid to interpret
+RBL_Bank,Nifty50,3.1157595671029554,No (cointegration not confirmed)
+RBL_Bank,USDINR,6.8552300525526695,No (cointegration not confirmed)
+IDFC_First_Bank,Nifty50,3.9744937924074177,No (cointegration not confirmed)
+IDFC_First_Bank,USDINR,7.682904776541294,No (cointegration not confirmed)
+Axis_Bank,Nifty50,0.9746432220469222,No (cointegration not confirmed)
+Axis_Bank,USDINR,variable not in model,No (cointegration not confirmed)
+HDFC_Bank,Nifty50,1.215611353617695,No (cointegration not confirmed)
+HDFC_Bank,USDINR,-1.9592212316780833,No (cointegration not confirmed)
